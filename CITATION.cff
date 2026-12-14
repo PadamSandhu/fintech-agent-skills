@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "fintech-agent-skills: Agent Skills and Prompts for Payments, Fraud, and Risk UX"
+message: "If you reference these skills or prompts in software, benchmarks, or papers, please cite this repository."
+type: software
+authors:
+  - family-names: Sandhu
+    given-names: Padamjit
+    orcid: "https://orcid.org/0009-0007-1494-9638"
+repository-code: "https://github.com/PadamSandhu/fintech-agent-skills"
+url: "https://github.com/PadamSandhu/fintech-agent-skills"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - fintech-ux
+  - fraud-prevention
+  - risk-management
+  - human-factors
+  - ai-agents
+  - delegated-authorization
+  - design-systems
+  - coding-agents
+references:
+  - type: conference-paper
+    title: "A Review of Screenshot-to-Code Generation Systems"
+    authors:
+      - family-names: Sandhu
+        given-names: Padamjit
+      - family-names: Khurana
+        given-names: Pankaj
+      - family-names: Singla
+        given-names: Jimmy
+    year: 2026
+    doi: "10.1109/ICCCES62661.2026.11436626"
+  - type: conference-paper
+    title: "Benchmarking Large Language Models for Automated Code Changes: A Systematic Review"
+    authors:
+      - family-names: Sandhu
+        given-names: Padamjit
+      - family-names: Khurana
+        given-names: Pankaj
+      - family-names: Singla
+        given-names: Jimmy
+    year: 2026
+    doi: "10.1109/IDCIOT67589.2026.11455819"
