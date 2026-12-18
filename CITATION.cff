@@ -10,6 +10,7 @@ repository-code: "https://github.com/PadamSandhu/fintech-agent-skills"
 url: "https://github.com/PadamSandhu/fintech-agent-skills"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25399111"
 date-released: "2026-12-14"
 keywords:
   - fintech-ux

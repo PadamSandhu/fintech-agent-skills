@@ -7,6 +7,7 @@
 [![Agents](https://img.shields.io/badge/Works_With-Codex_%7C_Claude_Code_%7C_Cursor_%7C_Antigravity_%7C_ChatGPT-2563EB?style=flat-square)](./AGENTS.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-334155?style=flat-square)](./LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--1494--9638-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-1494-9638)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25399111-1D4ED8?style=flat-square)](https://doi.org/10.5281/zenodo.25399111)
 
 If you ask a code-writing agent to implement a screen to make payments, run checks against fraud rules, or get user consent to act on their behalf using an AI, chances are it will look pretty good at first pass. Start digging into the flows around money movement and other user interactions, though, and you'll find:
 
