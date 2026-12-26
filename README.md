@@ -168,8 +168,16 @@ Many of these skills draw on my day-to-day experience and blog posts I've writte
 
 If you reference this repo in a paper, benchmark, or engineering doc, you can use GitHub's **Cite this repository** button or [`CITATION.cff`](./CITATION.cff).
 
+## Related Video Explainers
+
+- [Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)](https://youtu.be/cIBNsyCvWE8) ([Watch page](https://padamjitsandhu.com/videos/agents-md-context-rot/))
+- [Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)](https://youtu.be/n5twla97J48) ([Watch page](https://padamjitsandhu.com/videos/mcp-server-design-system/))
+- [Beyond Vibe Coding: The 6-Check Harness for Real Production](https://youtu.be/WCS4r7g3IAQ) ([Watch page](https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/))
+- [Why OAuth Breaks for AI Agents (And What Replaces It)](https://youtu.be/zaPccVZzvqM) ([Watch page](https://padamjitsandhu.com/videos/oauth-ai-agents/))
+- [Why AI Coding Agents Break Real UIs (And How to Benchmark)](https://youtu.be/eT0I7wDe-lI) ([Watch page](https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/))
+
 ## Author
 
-**[Padamjit (Padam) Sandhu](https://www.linkedin.com/in/sandhp7)** ([ORCID: `0009-0007-1494-9638`](https://orcid.org/0009-0007-1494-9638) · [Google Scholar](https://scholar.google.com/citations?user=9B-q3vkAAAAJ)), Staff Software Engineer (UX & Human Factors for AI Fraud Prevention and Risk Management).
+**[Padamjit (Padam) Sandhu](https://padamjitsandhu.com/)** ([YouTube](https://www.youtube.com/@PadamSandhu) · [ORCID: `0009-0007-1494-9638`](https://orcid.org/0009-0007-1494-9638) · [Google Scholar](https://scholar.google.com/citations?user=9B-q3vkAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sandhp7)), Senior Software Engineer at PayPal working on AI agent systems, structured protocols, and financial risk software.
 
 *This is a personal open-source project, and nothing to do with my employer, PayPal.*
